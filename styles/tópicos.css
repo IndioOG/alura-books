@@ -1,0 +1,30 @@
+.tópicos {
+    background: var(--azul-degrade);
+    text-align: center;
+}
+
+.tópicos__titulo {
+    color: var(--branco);
+    font-weight: 300;
+    padding: 2em 0;
+}
+
+.tópicos__lista {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding-bottom: 1.5em;
+}
+
+.tópicos__item {
+    background-color: var(--laranja);
+    padding: 1em;
+}
+
+.tópicos__link {
+    color: var(--branco);
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
